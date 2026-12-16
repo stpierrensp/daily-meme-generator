@@ -27,7 +27,7 @@ def _get(url: str) -> bytes:
         return resp.read()
 
 
-def fetch_templates(max_templates: int = 60) -> list[Template]:
+def fetch_templates() -> list[Template]:
     """Return popular two-caption templates (classic top text / bottom text)."""
     data = json.loads(_get(IMGFLIP_URL))
     if not data.get("success"):
@@ -37,7 +37,7 @@ def fetch_templates(max_templates: int = 60) -> list[Template]:
         for m in data["data"]["memes"]
         if int(m["box_count"]) == 2
     ]
-    return templates[:max_templates]
+    return templates
 
 
 def download_template(t: Template) -> Path:

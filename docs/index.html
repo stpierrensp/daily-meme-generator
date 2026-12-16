@@ -12,15 +12,19 @@
     header { padding: 28px 16px 8px; text-align:center; }
     header h1 { margin:0 0 4px; font-size: 1.8rem; }
     header p { margin:0; color:var(--muted); }
-    main { max-width: 720px; margin: 0 auto; padding: 16px; display:grid; gap: 24px; }
-    .card { background:var(--card); border-radius: 14px; overflow:hidden; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
+    main { max-width: 1100px; margin: 0 auto; padding: 16px; }
+    .day { margin-bottom: 36px; }
+    .day h2 { font-size: 1.1rem; color: var(--muted); font-weight: 600; margin: 0 0 12px; }
+    .grid { display:grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr)); }
+    .card { background:var(--card); border-radius: 14px; overflow:hidden; box-shadow: 0 2px 10px rgba(0,0,0,.15); display:flex; flex-direction:column; }
     .card img { width:100%; display:block; }
-    .body { padding: 14px 16px 16px; }
-    .date { color:var(--muted); font-size:.85rem; }
-    .headline { margin: 6px 0 10px; font-weight:600; }
+    .body { padding: 14px 16px 16px; display:flex; flex-direction:column; flex:1; }
+    .tag { display:inline-block; align-self:flex-start; font-size:.75rem; font-weight:700; letter-spacing:.04em; text-transform:uppercase;
+      padding: 3px 9px; border-radius: 999px; background: rgba(79,140,255,.18); color: var(--accent); }
+    .headline { margin: 8px 0 10px; font-size: .9rem; color: var(--muted); }
     .headline a { color: inherit; }
     .post { white-space: pre-wrap; background: rgba(127,127,127,.12); padding: 10px 12px; border-radius: 8px; font-size: .95rem; }
-    .actions { display:flex; gap:8px; flex-wrap:wrap; margin-top: 12px; }
+    .actions { display:flex; gap:8px; flex-wrap:wrap; margin-top: auto; padding-top: 12px; }
     button, .btn { appearance:none; border:0; border-radius: 8px; padding: 9px 14px; font-size:.95rem; cursor:pointer;
       background: rgba(127,127,127,.2); color: var(--fg); text-decoration:none; }
     button.primary { background: var(--accent); color:#fff; }
@@ -30,7 +34,7 @@
 <body>
   <header>
     <h1>Daily News Memes</h1>
-    <p>A fresh meme from today's headlines, every day.</p>
+    <p>Four fresh picks from today's headlines: Tech, US/Canada, AI and Funny. Choose your favorite.</p>
   </header>
   <main id="feed"><div class="empty">Loading…</div></main>
 
@@ -41,11 +45,11 @@
       return `${m.social_post}\n\n${(m.hashtags || []).join(' ')}`.trim();
     }
 
-    async function share(m, btn) {
+    async function share(m, date, btn) {
       const text = postText(m);
       try {
         const blob = await (await fetch(m.image)).blob();
-        const file = new File([blob], `meme-${m.date}.jpg`, { type: blob.type || 'image/jpeg' });
+        const file = new File([blob], `meme-${date}-${m.category}.jpg`, { type: blob.type || 'image/jpeg' });
         if (navigator.canShare && navigator.canShare({ files: [file] })) {
           await navigator.share({ files: [file], text });
           return;
@@ -55,13 +59,13 @@
       btn.textContent = 'Post text copied — download the image to attach';
     }
 
-    function card(m) {
+    function card(m, date) {
       const el = document.createElement('article');
       el.className = 'card';
       el.innerHTML = `
         <img loading="lazy">
         <div class="body">
-          <div class="date"></div>
+          <span class="tag"></span>
           <div class="headline">Based on: <a target="_blank" rel="noopener"></a> <span class="src"></span></div>
           <div class="post"></div>
           <div class="actions">
@@ -72,15 +76,15 @@
         </div>`;
       const img = el.querySelector('img');
       img.src = m.image; img.alt = m.alt_text || m.headline;
-      el.querySelector('.date').textContent = new Date(m.date + 'T12:00:00Z').toDateString();
+      el.querySelector('.tag').textContent = m.category_label || m.category;
       const a = el.querySelector('.headline a');
       a.textContent = m.headline; a.href = m.link;
       el.querySelector('.src').textContent = `(${m.source})`;
       el.querySelector('.post').textContent = postText(m);
       const dl = el.querySelector('.download');
-      dl.href = m.image; dl.download = `meme-${m.date}.jpg`;
+      dl.href = m.image; dl.download = `meme-${date}-${m.category}.jpg`;
       const shareBtn = el.querySelector('.share');
-      shareBtn.onclick = () => share(m, shareBtn);
+      shareBtn.onclick = () => share(m, date, shareBtn);
       const copyBtn = el.querySelector('.copy');
       copyBtn.onclick = async () => {
         await navigator.clipboard.writeText(postText(m));
@@ -93,13 +97,24 @@
     fetch('memes.json', { cache: 'no-store' })
       .then(r => r.ok ? r.json() : [])
       .catch(() => [])
-      .then(memes => {
+      .then(days => {
         feed.innerHTML = '';
-        if (!memes.length) {
-          feed.innerHTML = '<div class="empty">No memes yet. The first one arrives after the daily job runs.</div>';
+        if (!days.length) {
+          feed.innerHTML = '<div class="empty">No memes yet. The first batch arrives after the daily job runs.</div>';
           return;
         }
-        memes.forEach(m => feed.appendChild(card(m)));
+        days.forEach((day, i) => {
+          const section = document.createElement('section');
+          section.className = 'day';
+          const h = document.createElement('h2');
+          const label = new Date(day.date + 'T12:00:00Z').toDateString();
+          h.textContent = i === 0 ? `Latest: ${label}` : label;
+          const grid = document.createElement('div');
+          grid.className = 'grid';
+          day.memes.forEach(m => grid.appendChild(card(m, day.date)));
+          section.append(h, grid);
+          feed.appendChild(section);
+        });
       });
   </script>
 </body>

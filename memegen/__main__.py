@@ -1,9 +1,10 @@
-"""Generate today's news meme.
+"""Generate today's news memes: one per category (Tech, US/Canada, AI, Funny).
 
 Usage:
-    python -m memegen              # generate today's meme (skips if it already exists)
-    python -m memegen --force      # regenerate today's meme
-    python -m memegen --dry-run    # no Claude call; placeholder captions to test rendering
+    python -m memegen                    # generate today's 4 memes (skips if they exist)
+    python -m memegen --force            # regenerate all 4 of today's memes
+    python -m memegen --category ai      # regenerate just one category for today
+    python -m memegen --dry-run          # no Claude call; placeholder captions to test rendering
 """
 
 from __future__ import annotations
@@ -13,99 +14,125 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from .news import fetch_headlines
+from .news import CATEGORIES, fetch_headlines
 from .render import render_meme
 from .templates import download_template, fetch_templates
 
 SITE_DIR = Path("docs")
 MEME_DIR = SITE_DIR / "memes"
 INDEX_FILE = SITE_DIR / "memes.json"
+TEMPLATE_COOLDOWN_DAYS = 7  # don't reuse a template image within this many days
+HEADLINE_MEMORY_DAYS = 7    # don't reuse a story within this many days
 
 
 def load_index() -> list[dict]:
-    if INDEX_FILE.exists():
-        return json.loads(INDEX_FILE.read_text())
-    return []
+    """Index is a list of days, newest first: [{"date": ..., "memes": [...]}, ...]."""
+    if not INDEX_FILE.exists():
+        return []
+    return json.loads(INDEX_FILE.read_text())
 
 
-def save_index(entries: list[dict]) -> None:
-    INDEX_FILE.parent.mkdir(parents=True, exist_ok=True)
-    INDEX_FILE.write_text(json.dumps(entries, indent=2, ensure_ascii=False) + "\n")
+def save_index(days: list[dict]) -> None:
+    order = list(CATEGORIES)
+    for day in days:
+        day["memes"].sort(key=lambda m: order.index(m["category"]) if m["category"] in order else 99)
+    days.sort(key=lambda d: d["date"], reverse=True)
+    INDEX_FILE.write_text(json.dumps(days, indent=2, ensure_ascii=False) + "\n")
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Generate a meme from today's news.")
-    parser.add_argument("--force", action="store_true", help="overwrite today's meme")
+    parser = argparse.ArgumentParser(description="Generate memes from today's news.")
+    parser.add_argument("--force", action="store_true", help="regenerate today's memes")
+    parser.add_argument("--category", choices=list(CATEGORIES), help="regenerate one category")
     parser.add_argument("--dry-run", action="store_true", help="skip Claude; placeholder text")
     parser.add_argument("--date", help="override date (YYYY-MM-DD)")
     args = parser.parse_args()
 
     date = args.date or dt.datetime.now(dt.timezone.utc).date().isoformat()
-    entries = load_index()
-    existing = next((e for e in entries if e["date"] == date), None)
-    if existing and not args.force:
-        print(f"Meme for {date} already exists ({existing['image']}). Use --force to redo.")
+    days = load_index()
+    today = next((d for d in days if d["date"] == date), None)
+    have = {m["category"] for m in today["memes"]} if today else set()
+
+    if args.category:
+        categories = [args.category]
+    elif args.force:
+        categories = list(CATEGORIES)
+    else:
+        categories = [c for c in CATEGORIES if c not in have]
+    if not categories:
+        print(f"All memes for {date} already exist. Use --force or --category to redo.")
         return
 
+    # Memes we're keeping today, plus recent days, determine what to avoid.
+    keep_today = [m for m in (today["memes"] if today else []) if m["category"] not in categories]
+    recent_days = [d for d in days if d["date"] != date][:TEMPLATE_COOLDOWN_DAYS]
+    recent_memes = keep_today + [m for d in recent_days for m in d["memes"]]
+    avoid_template_names = {m["template"] for m in recent_memes}
+    avoid_titles = [m["headline"] for m in keep_today] + [
+        m["headline"] for d in recent_days[:HEADLINE_MEMORY_DAYS] for m in d["memes"]]
+
     print("Fetching headlines...")
-    headlines = fetch_headlines()
-    print(f"  {len(headlines)} headlines")
+    headlines_by_cat = {}
+    for c in categories:
+        headlines_by_cat[c] = fetch_headlines(c)
+        print(f"  {CATEGORIES[c]['label']}: {len(headlines_by_cat[c])}")
+
     print("Fetching templates...")
-    templates = fetch_templates()
-    print(f"  {len(templates)} templates")
+    all_templates = fetch_templates()
+    templates = [t for t in all_templates if t.name not in avoid_template_names]
+    # Never let the cooldown starve the pool; fall back to everything not used today.
+    if len(templates) < 3 * len(categories):
+        today_names = {m["template"] for m in keep_today}
+        templates = [t for t in all_templates if t.name not in today_names]
+    print(f"  {len(templates)} available (of {len(all_templates)}; recent ones excluded)")
 
     if args.dry_run:
         from .captions import MemePlan
 
-        plan = MemePlan(
-            headline=headlines[0],
-            template=templates[0],
-            caption_top="When you build a meme generator",
-            caption_bottom="And it actually works on the first try",
-            alt_text="Dry-run test meme",
-            social_post="Test post from a dry run.",
-            hashtags=["#test"],
-        )
+        plans = [
+            MemePlan(c, headlines_by_cat[c][0], templates[i], f"{CATEGORIES[c]['label']} news today",
+                     "Everything is fine", "Dry-run test meme", "Test post.", ["#test"])
+            for i, c in enumerate(categories)
+        ]
     else:
-        from .captions import plan_meme
+        from .captions import plan_memes
 
-        recent = [e["headline"] for e in entries[:14]]
-        print("Asking Claude for today's meme...")
-        plan = plan_meme(headlines, templates, avoid_titles=recent)
+        print(f"Asking Claude for {len(categories)} meme(s)...")
+        plans = plan_memes(headlines_by_cat, templates, avoid_titles=avoid_titles)
 
-    template_path = download_template(plan.template)
-    suffix = "-dryrun" if args.dry_run else ""
-    out_path = MEME_DIR / f"{date}{suffix}.jpg"
-    render_meme(template_path, plan.caption_top, plan.caption_bottom, out_path)
-
-    entry = {
-        "date": date,
-        "image": str(out_path.relative_to(SITE_DIR)),
-        "headline": plan.headline.title,
-        "source": plan.headline.source,
-        "link": plan.headline.link,
-        "template": plan.template.name,
-        "caption_top": plan.caption_top,
-        "caption_bottom": plan.caption_bottom,
-        "alt_text": plan.alt_text,
-        "social_post": plan.social_post,
-        "hashtags": plan.hashtags,
-    }
-
-    print(f"\nSaved {out_path}")
-    print(f"  Headline: {entry['headline']} ({entry['source']})")
-    print(f"  Template: {entry['template']}")
-    print(f"  Top:      {entry['caption_top']}")
-    print(f"  Bottom:   {entry['caption_bottom']}")
-    print(f"  Post:     {entry['social_post']} {' '.join(entry['hashtags'])}")
+    new_memes = []
+    for plan in plans:
+        suffix = "-dryrun" if args.dry_run else ""
+        out_path = MEME_DIR / f"{date}-{plan.category}{suffix}.jpg"
+        render_meme(download_template(plan.template), plan.caption_top, plan.caption_bottom, out_path)
+        meme = {
+            "category": plan.category,
+            "category_label": CATEGORIES[plan.category]["label"],
+            "image": str(out_path.relative_to(SITE_DIR)),
+            "headline": plan.headline.title,
+            "source": plan.headline.source,
+            "link": plan.headline.link,
+            "template": plan.template.name,
+            "caption_top": plan.caption_top,
+            "caption_bottom": plan.caption_bottom,
+            "alt_text": plan.alt_text,
+            "social_post": plan.social_post,
+            "hashtags": plan.hashtags,
+        }
+        new_memes.append(meme)
+        print(f"\n[{meme['category_label']}] {out_path}")
+        print(f"  Headline: {meme['headline']} ({meme['source']})")
+        print(f"  Template: {meme['template']}")
+        print(f"  Top:      {meme['caption_top']}")
+        print(f"  Bottom:   {meme['caption_bottom']}")
+        print(f"  Post:     {meme['social_post']} {' '.join(meme['hashtags'])}")
 
     if args.dry_run:
-        print("(dry run: gallery index not updated)")
+        print("\n(dry run: gallery index not updated)")
         return
-    entries = [e for e in entries if e["date"] != date]
-    entries.insert(0, entry)
-    entries.sort(key=lambda e: e["date"], reverse=True)
-    save_index(entries)
+    days = [d for d in days if d["date"] != date]
+    days.append({"date": date, "memes": keep_today + new_memes})
+    save_index(days)
 
 
 if __name__ == "__main__":

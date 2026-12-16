@@ -1,4 +1,4 @@
-name: Daily meme
+name: Daily memes
 
 on:
   schedule:
@@ -7,9 +7,14 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: "Regenerate today's meme even if it exists"
+        description: "Regenerate all of today's memes even if they exist"
         type: boolean
         default: false
+      category:
+        description: "Or regenerate just one category"
+        type: choice
+        default: all
+        options: [all, tech, us_ca, ai, funny]
 
 permissions:
   contents: write
@@ -34,7 +39,13 @@ jobs:
       - name: Generate meme
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python -m memegen ${{ inputs.force && '--force' || '' }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.force }}" = "true" ]; then ARGS="--force"; fi
+          if [ -n "${{ inputs.category }}" ] && [ "${{ inputs.category }}" != "all" ]; then
+            ARGS="--category ${{ inputs.category }}"
+          fi
+          python -m memegen $ARGS
 
       - name: Commit and push
         run: |
@@ -44,6 +55,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nothing new to commit."
           else
-            git commit -m "Daily meme for $(date -u +%F)"
+            git commit -m "Daily memes for $(date -u +%F)"
+            git pull --rebase
             git push
           fi
