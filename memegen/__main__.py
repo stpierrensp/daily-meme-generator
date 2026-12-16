@@ -15,6 +15,7 @@ import json
 from pathlib import Path
 
 from .news import CATEGORIES, fetch_headlines
+from .pages import build_pages
 from .render import render_meme
 from .templates import download_template, fetch_templates
 
@@ -133,6 +134,7 @@ def main() -> None:
     days = [d for d in days if d["date"] != date]
     days.append({"date": date, "memes": keep_today + new_memes})
     save_index(days)
+    build_pages(days)
 
 
 if __name__ == "__main__":

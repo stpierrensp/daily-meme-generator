@@ -45,17 +45,23 @@
       return `${m.social_post}\n\n${(m.hashtags || []).join(' ')}`.trim();
     }
 
-    async function share(m, date, btn) {
+    // Image files are fetched ahead of time: Safari only opens the share sheet when
+    // share() is called directly inside the tap, with no network wait in between.
+    const files = {};
+    function prefetch(m, date) {
+      fetch(m.image).then(r => r.blob()).then(b => {
+        files[m.image] = new File([b], `meme-${date}-${m.category}.jpg`, { type: b.type || 'image/jpeg' });
+      }).catch(() => {});
+    }
+
+    function share(m, btn) {
       const text = postText(m);
-      try {
-        const blob = await (await fetch(m.image)).blob();
-        const file = new File([blob], `meme-${date}-${m.category}.jpg`, { type: blob.type || 'image/jpeg' });
-        if (navigator.canShare && navigator.canShare({ files: [file] })) {
-          await navigator.share({ files: [file], text });
-          return;
-        }
-      } catch (e) { if (e.name === 'AbortError') return; }
-      await navigator.clipboard.writeText(text);
+      const file = files[m.image];
+      navigator.clipboard && navigator.clipboard.writeText(text).catch(() => {});
+      if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+        navigator.share({ files: [file], text }).catch(() => {});
+        return;
+      }
       btn.textContent = 'Post text copied — download the image to attach';
     }
 
@@ -72,6 +78,7 @@
             <button class="primary share">Share</button>
             <a class="btn download">Download</a>
             <button class="copy">Copy post text</button>
+            <a class="btn link">Share page</a>
           </div>
         </div>`;
       const img = el.querySelector('img');
@@ -84,7 +91,9 @@
       const dl = el.querySelector('.download');
       dl.href = m.image; dl.download = `meme-${date}-${m.category}.jpg`;
       const shareBtn = el.querySelector('.share');
-      shareBtn.onclick = () => share(m, date, shareBtn);
+      shareBtn.onclick = () => share(m, shareBtn);
+      el.querySelector('.link').href = `m/${date}-${m.category}.html`;
+      prefetch(m, date);
       const copyBtn = el.querySelector('.copy');
       copyBtn.onclick = async () => {
         await navigator.clipboard.writeText(postText(m));

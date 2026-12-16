@@ -36,7 +36,8 @@ Preview the gallery: `python3 -m http.server -d docs 8000` then open http://loca
 
 - Workflow: `.github/workflows/daily-meme.yml` (runs 13:00 UTC; edit the cron to change).
 - Requires repo secret `ANTHROPIC_API_KEY`.
-- Run it on demand from the **Actions** tab -> *Daily memes* -> *Run workflow*; pick a
+- Run it on demand from the **Actions** tab -> *Daily memes* -> *Run workflow*; tick
+  *email only* to resend the email, pick a
   category to regenerate just that one, or tick *force* to redo all four.
 
 ## Email notification
@@ -51,6 +52,12 @@ Actions):
 | `SMTP_USER` | the Gmail address that sends it |
 | `SMTP_PASSWORD` | a Gmail **app password** (myaccount.google.com/apppasswords; needs 2-Step Verification) |
 | `SMTP_HOST` / `SMTP_PORT` | optional; defaults `smtp.gmail.com` / `465` |
+
+Each meme in the email has a **Share this meme** button that opens its share page
+(`docs/m/<date>-<category>.html`). One tap there opens the phone's share sheet with the
+image and caption attached (the caption is also copied, since some apps like Instagram drop
+it). Quick links start a post on X, Facebook, LinkedIn, Reddit or WhatsApp; those show the
+meme as a large link preview.
 
 If the secrets aren't set, the email step is skipped and the memes are still published.
 Preview locally: `.venv/bin/python -m memegen.notify --preview out.eml`

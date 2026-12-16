@@ -26,13 +26,11 @@ from email.message import EmailMessage
 from email.utils import make_msgid
 from pathlib import Path
 
+from .pages import SITE_URL as GALLERY_URL
+from .pages import page_url, post_text, share_links
+
 SITE_DIR = Path("docs")
 INDEX_FILE = SITE_DIR / "memes.json"
-GALLERY_URL = os.environ.get("GALLERY_URL", "https://stpierrensp.github.io/daily-meme-generator/")
-
-
-def post_text(m: dict) -> str:
-    return f"{m['social_post']}\n\n{' '.join(m.get('hashtags', []))}".strip()
 
 
 def build_email(day: dict, sender: str, recipient: str) -> EmailMessage:
@@ -53,6 +51,8 @@ def build_email(day: dict, sender: str, recipient: str) -> EmailMessage:
             "",
             post_text(m),
             "",
+            f"Share: {page_url(date, m)}",
+            "",
         ]
     lines.append("Images are attached.")
     msg.set_content("\n".join(lines))
@@ -72,6 +72,15 @@ def build_email(day: dict, sender: str, recipient: str) -> EmailMessage:
         </div>
         <div style="font:15px/1.45 system-ui,sans-serif;color:#111;background:#f1f3f6;border-radius:8px;
                     padding:12px 14px;white-space:pre-wrap">{e(post_text(m))}</div>
+        <a href="{e(page_url(date, m))}"
+           style="display:block;margin:12px 0 0;padding:14px 18px;border-radius:10px;background:#4f8cff;
+                  color:#ffffff;text-align:center;text-decoration:none;font:700 16px/1.2 system-ui,sans-serif">
+          Share this meme (image + caption)</a>
+        <div style="font:13px/1.4 system-ui,sans-serif;color:#666;text-align:center;margin:10px 0 0">
+          Quick post: {" &middot; ".join(
+              f'<a href="{e(href)}" style="color:#4f8cff;text-decoration:none">{e(name)}</a>'
+              for name, href in share_links(date, m).items())}
+        </div>
       </td></tr>""")
 
     msg.add_alternative(f"""<!doctype html>
@@ -80,9 +89,9 @@ def build_email(day: dict, sender: str, recipient: str) -> EmailMessage:
     <tr><td style="padding:0 0 20px">
       <h1 style="font:700 22px/1.2 system-ui,sans-serif;margin:0 0 6px;color:#111">Today's memes are ready</h1>
       <p style="font:14px/1.4 system-ui,sans-serif;margin:0;color:#555">
-        Pick your favorite. On your phone, tap an image (or the attachment) and choose Share,
-        then paste the post text below it. Or use the
-        <a href="{GALLERY_URL}" style="color:#4f8cff">gallery's Share buttons</a>.
+        Pick your favorite and tap <b>Share this meme</b> to send the image and caption to any app
+        on your phone. Or tap a network under it to start a post with the caption filled in.
+        All memes: <a href="{GALLERY_URL}" style="color:#4f8cff">gallery</a>.
       </p>
     </td></tr>
     {''.join(cards)}

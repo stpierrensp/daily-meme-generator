@@ -15,6 +15,10 @@ on:
         type: choice
         default: all
         options: [all, tech, us_ca, ai, funny]
+      email_only:
+        description: "Just resend today's email (no new memes)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -37,6 +41,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Generate meme
+        if: ${{ !inputs.email_only }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
@@ -63,7 +68,7 @@ jobs:
           fi
 
       - name: Email the memes
-        if: steps.commit.outputs.changed == 'true'
+        if: steps.commit.outputs.changed == 'true' || inputs.email_only
         env:
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
