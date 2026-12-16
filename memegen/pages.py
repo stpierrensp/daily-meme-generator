@@ -76,6 +76,9 @@ PAGE_TEMPLATE = """<!doctype html>
     .post {{ white-space: pre-wrap; background: rgba(127,127,127,.12); padding: 10px 12px; border-radius: 8px; }}
     .share {{ width:100%; margin-top: 14px; padding: 16px; font-size: 1.15rem; font-weight: 700; border:0; border-radius: 12px;
       background: var(--accent); color: #fff; cursor: pointer; }}
+    .ig {{ width:100%; margin-top: 10px; padding: 14px; font-size: 1.05rem; font-weight: 700; border:0; border-radius: 12px;
+      color:#fff; cursor:pointer; background: linear-gradient(45deg,#f58529,#dd2a7b 50%,#8134af 80%,#515bd4); }}
+    .ig.highlight {{ outline: 3px solid #dd2a7b; outline-offset: 3px; }}
     .hint {{ text-align:center; color: var(--muted); font-size: .85rem; min-height: 1.2em; margin: 8px 0 0; }}
     .row {{ display:flex; gap:8px; flex-wrap:wrap; margin-top: 12px; }}
     .row a, .row button {{ flex: 1 1 auto; text-align:center; appearance:none; border:0; border-radius: 8px; padding: 10px 12px;
@@ -92,6 +95,7 @@ PAGE_TEMPLATE = """<!doctype html>
       <div class="headline">Based on: <a href="{link}" target="_blank" rel="noopener">{headline}</a> ({source})</div>
       <div class="post" id="caption">{caption}</div>
       <button class="share" id="share">Share image + caption</button>
+      <button class="ig" id="instagram">Share to Instagram</button>
       <p class="hint" id="hint"></p>
       <div class="row">
         <button id="copy">Copy caption</button>
@@ -127,6 +131,28 @@ PAGE_TEMPLATE = """<!doctype html>
       hint.textContent = 'Caption copied. This browser cannot share images directly: download the image, then paste the caption.';
     }}
   }};
+  // Instagram has no web posting link. Its share option in the phone's share sheet takes the
+  // image only and ignores text, so share just the file and copy the caption to paste.
+  const igBtn = document.getElementById('instagram');
+  igBtn.onclick = () => {{
+    copyCaption();
+    if (file && navigator.canShare && navigator.canShare({{ files: [file] }})) {{
+      hint.textContent = 'Caption copied. Pick Instagram (Feed, Story or Message), then paste the caption.';
+      navigator.share({{ files: [file] }}).catch(() => {{}});
+    }} else {{
+      // Desktop: download the image and open Instagram to create the post there.
+      const a = document.createElement('a');
+      a.href = {image_rel_json}; a.download = {filename_json}; a.click();
+      window.open('https://www.instagram.com/', '_blank', 'noopener');
+      hint.textContent = 'Image downloaded and caption copied. On Instagram, click Create (+), upload the image, then paste the caption.';
+    }}
+  }};
+  if (location.hash === '#instagram') {{
+    igBtn.classList.add('highlight');
+    igBtn.scrollIntoView({{ block: 'center' }});
+    hint.textContent = 'Tap "Share to Instagram", then choose Instagram.';
+  }}
+
   document.getElementById('copy').onclick = () => copyCaption().then(() => hint.textContent = 'Caption copied.');
 </script>
 </body>

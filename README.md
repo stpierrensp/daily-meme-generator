@@ -56,7 +56,8 @@ Actions):
 Each meme in the email has a **Share this meme** button that opens its share page
 (`docs/m/<date>-<category>.html`). One tap there opens the phone's share sheet with the
 image and caption attached (the caption is also copied, since some apps like Instagram drop
-it). Quick links start a post on X, Facebook, LinkedIn, Reddit or WhatsApp; those show the
+it). A **Share to Instagram** button shares just the image (Instagram ignores text) and
+copies the caption to paste. Quick links start a post on X, Facebook, LinkedIn, Reddit or WhatsApp; those show the
 meme as a large link preview.
 
 If the secrets aren't set, the email step is skipped and the memes are still published.

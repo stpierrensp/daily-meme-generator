@@ -79,7 +79,8 @@ def build_email(day: dict, sender: str, recipient: str) -> EmailMessage:
         <div style="font:13px/1.4 system-ui,sans-serif;color:#666;text-align:center;margin:10px 0 0">
           Quick post: {" &middot; ".join(
               f'<a href="{e(href)}" style="color:#4f8cff;text-decoration:none">{e(name)}</a>'
-              for name, href in share_links(date, m).items())}
+              for name, href in {"Instagram": page_url(date, m) + "#instagram",
+                                 **share_links(date, m)}.items())}
         </div>
       </td></tr>""")
 
