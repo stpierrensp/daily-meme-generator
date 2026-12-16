@@ -76,7 +76,8 @@ def _schema(categories: list[str], template_ids: list[str]) -> dict:
 
 
 def _ask(client: anthropic.Anthropic, messages: list[dict], schema: dict):
-    response = client.beta.messages.create(
+    # Streamed so long generations don't hit HTTP timeouts; we only need the final message.
+    with client.beta.messages.stream(
         model=MODEL,
         max_tokens=32000,
         thinking={"type": "adaptive"},
@@ -86,7 +87,8 @@ def _ask(client: anthropic.Anthropic, messages: list[dict], schema: dict):
         fallbacks="default",
         system=SYSTEM_PROMPT,
         messages=messages,
-    )
+    ) as stream:
+        response = stream.get_final_message()
     if response.stop_reason == "refusal":
         raise RuntimeError("Claude declined to write memes for today's headlines.")
     if response.stop_reason == "max_tokens":
