@@ -39,6 +39,22 @@ Preview the gallery: `python3 -m http.server -d docs 8000` then open http://loca
 - Run it on demand from the **Actions** tab -> *Daily memes* -> *Run workflow*; pick a
   category to regenerate just that one, or tick *force* to redo all four.
 
+## Email notification
+
+After new memes are published, the workflow emails them to you (images inline and attached,
+with post text ready to paste). Add these repo secrets (Settings -> Secrets and variables ->
+Actions):
+
+| Secret | Value |
+|---|---|
+| `EMAIL_TO` | where to send (your personal email) |
+| `SMTP_USER` | the Gmail address that sends it |
+| `SMTP_PASSWORD` | a Gmail **app password** (myaccount.google.com/apppasswords; needs 2-Step Verification) |
+| `SMTP_HOST` / `SMTP_PORT` | optional; defaults `smtp.gmail.com` / `465` |
+
+If the secrets aren't set, the email step is skipped and the memes are still published.
+Preview locally: `.venv/bin/python -m memegen.notify --preview out.eml`
+
 ## Customize
 
 - Categories and news sources: `CATEGORIES` in `memegen/news.py`
