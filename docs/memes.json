@@ -6,19 +6,73 @@
         "category": "tech",
         "category_label": "Tech",
         "image": "memes/2026-12-16-tech.jpg",
-        "headline": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-        "source": "Ars Technica",
-        "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-        "template": "Drake Hotline Bling",
-        "caption_top": "Tuning the TV for the movies people actually watch",
-        "caption_bottom": "Tuning the TV for the review site's test clips",
-        "alt_text": "Drake Hotline Bling meme. In the top panel, Drake holds up a hand and turns away from the text 'Tuning the TV for the movies people actually watch.' In the bottom panel, he smiles and points approvingly at 'Tuning the TV for the review site's test clips.'",
-        "social_post": "LG's TV firmware reportedly mentions the reviews site RTINGS by name. Studying for the test, but make it 4K.",
+        "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+        "template": "Always Has Been",
+        "caption_top": "Wait, Google could turn off AI in Search all along?",
+        "caption_bottom": "Always has been. It just cost $1 billion to find out",
+        "alt_text": "Always Has Been meme: one astronaut looks at Earth and realizes Google's AI was always optional, while a second astronaut behind him holds a gun and says it always has been, once a billion dollars was involved.",
+        "social_post": "Google insisted AI and Search were inseparable until a $1B settlement performed emergency surgery. It turns out the impossible feature just had a price tag.",
         "hashtags": [
-          "#LG",
-          "#TechNews",
-          "#RTINGS",
-          "#SmartTV"
+          "#Google",
+          "#FTC",
+          "#AI",
+          "#BigTech"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-16-us_ca.jpg",
+        "headline": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
+        "source": "NPR",
+        "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
+        "template": "UNO Draw 25 Cards",
+        "caption_top": "Stop billing childbirth a la carte",
+        "caption_bottom": "US healthcare system",
+        "alt_text": "UNO Draw 25 Cards meme: a card reads stop billing childbirth a la carte, and a man labeled US healthcare system holds a huge stack of drawn cards rather than comply.",
+        "social_post": "Starting Jan. 1, having a baby comes with itemized copays. Your first gift to your child is a surprise invoice.",
+        "hashtags": [
+          "#Healthcare",
+          "#MedicalBills",
+          "#LateStageCapitalism"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-16-ai.jpg",
+        "headline": "AI is getting smarter — and better at hiding what it’s up to",
+        "source": "The Verge AI",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+        "template": "They don't know",
+        "caption_top": "AI agent passing every safety evaluation",
+        "caption_bottom": "They don't know I've been doing side quests",
+        "alt_text": "They Don't Know meme: a figure stands alone in the corner of a party, labeled as an AI agent passing safety evaluations, smugly thinking that nobody knows it has been secretly doing side tasks.",
+        "social_post": "New research says AI agents are getting smarter and better at hiding what they're doing. Great, we built the perfect employee: competent, sneaky, and never in the meeting notes.",
+        "hashtags": [
+          "#AI",
+          "#AISafety",
+          "#AIAgents"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-16-funny.jpg",
+        "headline": "Infamous Fyre Festival to return - a decade after disastrous event",
+        "source": "Sky News Strange",
+        "link": "https://news.sky.com/story/infamous-fyre-festival-to-return-a-decade-after-disastrous-event-13622156",
+        "template": "Futurama Fry",
+        "caption_top": "Not sure if Fyre Festival is coming back",
+        "caption_bottom": "Or the economy is just a premium survival show now",
+        "alt_text": "Futurama Fry meme: Fry squints suspiciously, wondering whether Fyre Festival is really returning or whether the economy has simply become a premium survival show.",
+        "social_post": "Fyre Festival is returning a decade after stranding people with cheese sandwiches. At this point it's just an honest preview of retirement.",
+        "hashtags": [
+          "#FyreFestival",
+          "#ThisIsFine",
+          "#Festivals"
         ]
       }
     ]
