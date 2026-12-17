@@ -1,5 +1,82 @@
 [
   {
+    "date": "2026-12-17",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-17-tech.jpg",
+        "headline": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+        "template": "Waiting Skeleton",
+        "caption_top": "Apple Store staff waiting for",
+        "caption_bottom": "someone to ask about the Vision Pro",
+        "alt_text": "A skeleton sitting on a bench covered in cobwebs, waiting forever, captioned about Apple Store staff waiting for a Vision Pro customer.",
+        "social_post": "Only 3 of 269 Apple stores still stock the Vision Pro. The future of computing is now a museum exhibit with a $3,499 gift shop.",
+        "hashtags": [
+          "#Apple",
+          "#VisionPro",
+          "#Tech"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-17-us_ca.jpg",
+        "headline": "How much cash should you keep on hand if AI shuts down your bank?",
+        "source": "Global News",
+        "link": "https://globalnews.ca/news/12194926/canada-cyberattacks-cash-on-hand/",
+        "template": "Roll Safe Think About It",
+        "caption_top": "Can't lose your savings when AI crashes the bank",
+        "caption_bottom": "if you never had any savings",
+        "alt_text": "A man smirking and tapping his temple knowingly, captioned with a joke about avoiding AI bank outages by having no savings.",
+        "social_post": "Experts say keep cash on hand in case AI shuts down your bank. Joke's on them, my bank account has been in airplane mode since 2022.",
+        "hashtags": [
+          "#AI",
+          "#Banking",
+          "#LateStageCapitalism"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-17-ai.jpg",
+        "headline": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+        "source": "Wired AI",
+        "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+        "template": "Drake Hotline Bling",
+        "caption_top": "Telling human employees you appreciate them",
+        "caption_bottom": "Telling the AI that replaced them I love you",
+        "alt_text": "Drake waving away the top option and approving the bottom one, contrasting appreciation for human workers with affection for the AI that replaced them.",
+        "social_post": "Turns out AI agents perform better with words of affirmation. The humans got a pizza party and a severance PDF.",
+        "hashtags": [
+          "#AI",
+          "#FutureOfWork",
+          "#AIAgents"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-17-funny.jpg",
+        "headline": "Drivers sue Mercedes-Benz and allege car's logo gave them burns",
+        "source": "Sky News Strange",
+        "link": "https://news.sky.com/story/drivers-sue-mercedes-benz-and-allege-cars-logo-gave-them-burns-13571282",
+        "template": "Tuxedo Winnie The Pooh",
+        "caption_top": "Driving a car with a luxury logo on it",
+        "caption_bottom": "Getting the luxury logo branded onto you",
+        "alt_text": "Winnie the Pooh looking plain in the top panel and fancy in a tuxedo in the bottom panel, contrasting owning a Mercedes logo with having it burned onto your skin.",
+        "social_post": "Drivers say the AMG seat logo gave them burns. Brand loyalty has never been so literal.",
+        "hashtags": [
+          "#Mercedes",
+          "#OddNews",
+          "#BrandLoyalty"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "memes": [
       {
