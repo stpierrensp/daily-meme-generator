@@ -1,5 +1,85 @@
 [
   {
+    "date": "2026-12-18",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-18-tech.jpg",
+        "headline": "VMware now requires “entitlement-verified logins” to access support articles",
+        "source": "Ars Technica",
+        "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "template": "One Does Not Simply",
+        "caption_top": "One does not simply read a VMware support article",
+        "caption_bottom": "Without first proving Broadcom has been paid",
+        "alt_text": "Boromir from Lord of the Rings making a circle gesture with his hand, captioned: One does not simply read a VMware support article without first proving Broadcom has been paid.",
+        "social_post": "Broadcom has paywalled the instructions for fixing the product you already paid for. Platform security has never been so profitable.",
+        "hashtags": [
+          "#VMware",
+          "#Broadcom",
+          "#EnterpriseIT",
+          "#LateStageCapitalism"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-18-us_ca.jpg",
+        "headline": "Five Stunning Prices Approved by Medical Arbitrators",
+        "source": "NYT U.S.",
+        "link": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
+        "template": "Pawn Stars Best I Can Do",
+        "caption_top": "Doctor: I'd like $500 for reading this ankle X-ray",
+        "caption_bottom": "Arbitrator: Best I can do is $73,610",
+        "alt_text": "Rick Harrison from Pawn Stars making a reluctant offer, captioned: Doctor: I'd like $500 for reading this ankle X-ray. Arbitrator: Best I can do is $73,610.",
+        "social_post": "The law that ended surprise medical bills just moved the surprise somewhere you can't see it. The ankle X-ray now costs as much as a sedan.",
+        "hashtags": [
+          "#HealthCare",
+          "#MedicalBills",
+          "#NoSurprisesAct",
+          "#AmericanHealthcare"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-18-ai.jpg",
+        "headline": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+        "source": "Wired AI",
+        "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+        "template": "Yo Dawg Heard You",
+        "caption_top": "Yo dawg, heard you don't trust the AI",
+        "caption_bottom": "So we put AI in your AI to watch your AI",
+        "alt_text": "Xzibit laughing in the Yo Dawg meme, captioned: Yo dawg, heard you don't trust the AI, so we put AI in your AI to watch your AI.",
+        "social_post": "The plan to stop untrustworthy AI is to hire more AI to supervise it. Nobody has asked who audits the auditor, because the answer is also AI.",
+        "hashtags": [
+          "#AI",
+          "#AISafety",
+          "#OpenAI",
+          "#Anthropic"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-18-funny.jpg",
+        "headline": "Flight cancelled as child refuses to sit down and fasten seatbelt",
+        "source": "Sky News Strange",
+        "link": "https://news.sky.com/story/flight-cancelled-as-child-refuses-to-sit-down-and-fasten-seatbelt-13571526",
+        "template": "I'm The Captain Now",
+        "caption_top": "Child refusing to buckle the seatbelt",
+        "caption_bottom": "I'm the captain now",
+        "alt_text": "Scene from Captain Phillips with a pirate leaning in close, captioned: Child refusing to buckle the seatbelt. I'm the captain now.",
+        "social_post": "An entire commercial flight was cancelled by one tiny person who simply said no. Somewhere an airline exec is taking notes on how to cancel more flights.",
+        "hashtags": [
+          "#AirTravel",
+          "#FlightCancelled",
+          "#AviationNews"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "memes": [
       {
