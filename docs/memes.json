@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-19",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-19-tech.jpg",
+        "headline": "PBS station learned “important lessons” after losing access to 50TB of data",
+        "source": "Ars Technica",
+        "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "template": "Change My Mind",
+        "caption_top": "The cloud is just someone else's computer",
+        "caption_bottom": "And that someone can stop answering your calls",
+        "alt_text": "Change My Mind meme: a man sits at a table outside with a sign reading 'The cloud is just someone else's computer, and that someone can stop answering your calls.'",
+        "social_post": "A PBS station lost access to 50TB of data after its cloud provider ghosted it. Turns out 'serverless' can also mean 'data-less.'",
+        "hashtags": [
+          "#CloudComputing",
+          "#Backups",
+          "#TechFail"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-19-us_ca.jpg",
+        "headline": "White Rock woman leads class action over alleged illegal cellphone fees",
+        "source": "Global News",
+        "link": "https://globalnews.ca/news/12199038/white-rock-woman-leads-class-action-alleged-illegal-cellphone-fees/",
+        "template": "Bernie I Am Once Again Asking For Your Support",
+        "caption_top": "Telus, Bell and Rogers:",
+        "caption_bottom": "I am once again asking for your activation fee",
+        "alt_text": "Bernie Sanders in a winter coat and mittens, labeled 'Telus, Bell and Rogers,' with the caption 'I am once again asking for your activation fee.'",
+        "social_post": "A class action accuses Canada's big telecoms of still charging some version of an activation fee. You pay to turn it on, you pay to keep it on, and someday you'll pay to be buried with it.",
+        "hashtags": [
+          "#Telus",
+          "#Bell",
+          "#Rogers",
+          "#ClassAction"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-19-ai.jpg",
+        "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "source": "The Verge AI",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "template": "Domino Effect",
+        "caption_top": "Meta wants an AI data center in rural Louisiana",
+        "caption_bottom": "Seven new gas plants on your electric bill",
+        "alt_text": "Domino Effect meme: a tiny domino labeled 'Meta wants an AI data center in rural Louisiana' about to topple a giant domino labeled 'Seven new gas plants on your electric bill.'",
+        "social_post": "Meta needs seven gas plants to power its AI, and locals may get to help pay for them. Congratulations on your new role as an unpaid investor in the future.",
+        "hashtags": [
+          "#Meta",
+          "#AI",
+          "#DataCenters",
+          "#Energy"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-19-funny.jpg",
+        "headline": "One escaped capybara found, one still missing in Thailand",
+        "source": "UPI Odd News",
+        "link": "https://www.upi.com/Odd_News/2026/12/18/thailand-two-escaped-capybaras-one-still-missing/9241797602675/",
+        "template": "Anime Girl Hiding from Terminator",
+        "caption_top": "Thai authorities",
+        "caption_bottom": "The second capybara, finally free of the system",
+        "alt_text": "Anime Girl Hiding from Terminator meme: a robot labeled 'Thai authorities' searches a room while a girl labeled 'The second capybara, finally free of the system' hides out of sight.",
+        "social_post": "One escaped capybara was found in Thailand. The other is still out there, living the rent-free, boss-free life the rest of us will never have.",
+        "hashtags": [
+          "#Capybara",
+          "#Thailand",
+          "#OddNews"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "memes": [
       {
