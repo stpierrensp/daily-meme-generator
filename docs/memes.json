@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-20",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-20-tech.jpg",
+        "headline": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+        "source": "The Verge",
+        "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+        "template": "Evil Kermit",
+        "caption_top": "Me: just build a TV that's actually better",
+        "caption_bottom": "Me: hardcode the reviewer's name into the firmware",
+        "alt_text": "Evil Kermit meme: Kermit the Frog faces a hooded dark version of himself who whispers the bad idea of rigging the TV firmware to recognize the reviewer's benchmark tests.",
+        "social_post": "Why improve the product when you can just teach it to recognize the test? Truly the most honest work in consumer electronics.",
+        "hashtags": [
+          "#LG",
+          "#TVBenchmarks",
+          "#Rtings",
+          "#LateStageCapitalism"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-20-us_ca.jpg",
+        "headline": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+        "source": "NPR",
+        "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+        "template": "Monkey Puppet",
+        "caption_top": "Soldier gets 20 years for betting on classified intel",
+        "caption_bottom": "Congress, which does this with stocks every quarter:",
+        "alt_text": "Monkey Puppet meme: a puppet monkey glances sideways nervously, then looks away, representing Congress reacting to a soldier convicted for trading on classified information.",
+        "social_post": "A soldier faces 20 years for trading on classified info. Somewhere a senator's portfolio is nervously rebalancing itself.",
+        "hashtags": [
+          "#InsiderTrading",
+          "#PredictionMarkets",
+          "#Congress"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-20-ai.jpg",
+        "headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "source": "Ars Technica AI",
+        "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "template": "0 days without (Lenny, Simpsons)",
+        "caption_top": "0 days without",
+        "caption_bottom": "Google deprecating the model you just migrated to",
+        "alt_text": "Simpsons meme: Lenny stands beside a workplace safety sign reading '0 days without', with the caption about Google replacing its month-old Gemini model.",
+        "social_post": "Gemini Helium replaces the month-old Gemini Hydrogen. At this rate your production pipeline will be running on Uranium by spring, and so will your stress levels.",
+        "hashtags": [
+          "#Gemini",
+          "#Google",
+          "#AI",
+          "#Deprecated"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-20-funny.jpg",
+        "headline": "Boxer lands country's first Commonwealth Games medal without winning a fight",
+        "source": "Sky News Strange",
+        "link": "https://news.sky.com/story/tarona-taafaki-boxer-lands-tuvalus-first-commonwealth-games-medal-without-winning-a-fight-13569045",
+        "template": "Leonardo Dicaprio Cheers",
+        "caption_top": "Boxer wins a medal without winning a single fight",
+        "caption_bottom": "Every CEO getting a bonus after a bad year:",
+        "alt_text": "Leonardo DiCaprio Cheers meme: DiCaprio in a tuxedo raises a champagne glass in a toast, representing executives celebrating rewards they did not earn.",
+        "social_post": "Congrats to the Tuvalu boxer who medaled without winning a fight. The C-suite has been running this strategy for decades.",
+        "hashtags": [
+          "#CommonwealthGames",
+          "#Tuvalu",
+          "#CorporateLife"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "memes": [
       {
