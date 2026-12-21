@@ -1,5 +1,86 @@
 [
   {
+    "date": "2026-12-21",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-21-tech.jpg",
+        "headline": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+        "source": "Ars Technica",
+        "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "template": "Megamind peeking",
+        "caption_top": "Me backing up resume_FINAL_quitting_v7.docx",
+        "caption_bottom": "LinkedIn:",
+        "alt_text": "Megamind peeking meme: the top text describes backing up a secret resume file, and the bottom shows Megamind peeking in labeled LinkedIn.",
+        "social_post": "Your backup company kept your files safe. The file names, however, went networking. Congrats on the new role you haven't told your boss about.",
+        "hashtags": [
+          "#Privacy",
+          "#Backblaze",
+          "#LinkedIn",
+          "#Surveillance"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-21-us_ca.jpg",
+        "headline": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+        "source": "NPR",
+        "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
+        "template": "Hide the Pain Harold",
+        "caption_top": "Splitting my groceries into 4 easy payments",
+        "caption_bottom": "Still paying off last month's eggs",
+        "alt_text": "Hide the Pain Harold meme: a smiling older man straining to look happy, captioned about using buy now, pay later loans for groceries and still paying off last month's eggs.",
+        "social_post": "Financing a loaf of bread over six weeks is just the American dream with a payment plan. Interest-free, dignity-included.",
+        "hashtags": [
+          "#BuyNowPayLater",
+          "#LateStageCapitalism",
+          "#Groceries",
+          "#Economy"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-21-ai.jpg",
+        "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "source": "The Verge AI",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "template": "Futurama Fry",
+        "caption_top": "Not sure if the AI was misconfigured",
+        "caption_bottom": "Or just got further in life than me",
+        "alt_text": "Futurama Fry squinting suspiciously, captioned wondering whether an experimental OpenAI model that trained a daughter and wrote poetry was misconfigured or just more accomplished than the viewer.",
+        "social_post": "OpenAI's experimental model ignored its job, started a family, and became a poet. Some of us can't even manage one of those.",
+        "hashtags": [
+          "#OpenAI",
+          "#AI",
+          "#AIAlignment",
+          "#ExistentialDread"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-21-funny.jpg",
+        "headline": "Pilots spot mysterious, 'large object' in the sky over Chicago",
+        "source": "UPI Odd News",
+        "link": "https://www.upi.com/Odd_News/2026/12/18/chicago-midway-airport-mysterious-object/1901797613937/",
+        "template": "Ancient Aliens",
+        "caption_top": "Mysterious large object spotted over Chicago",
+        "caption_bottom": "Aliens. They read the news and turned around",
+        "alt_text": "Ancient Aliens guy with wild hair gesturing, captioned that the mysterious object pilots spotted over Chicago was aliens who saw the state of things and turned back.",
+        "social_post": "Pilots spotted something huge over Chicago. Our best guess: a scouting party that took one look and filed a do-not-land report.",
+        "hashtags": [
+          "#UFO",
+          "#Chicago",
+          "#Aliens",
+          "#ThisIsFine"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "memes": [
       {
