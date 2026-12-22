@@ -1,5 +1,86 @@
 [
   {
+    "date": "2026-12-22",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-22-tech.jpg",
+        "headline": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "template": "spiderman pointing at spiderman",
+        "caption_top": "Microsoft: AI labs create a security crisis, then profit",
+        "caption_bottom": "Microsoft, selling both Copilot and the patches",
+        "alt_text": "Spider-Man pointing at another identical Spider-Man. One is labeled as Microsoft accusing AI labs of creating a cybersecurity crisis and cashing in; the other is labeled as Microsoft selling both the AI and the security fixes.",
+        "social_post": "Satya Nadella is furious that someone is profiting from both the arsonist and the fire extinguisher, a business model he would know nothing about.",
+        "hashtags": [
+          "#Microsoft",
+          "#Cybersecurity",
+          "#AI",
+          "#BigTech"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-22-us_ca.jpg",
+        "headline": "Nova Scotia approves EverWind’s backup power plan at its $10-billion AI data centre",
+        "source": "Global News",
+        "link": "https://globalnews.ca/news/12203213/everwind-ai-data-centre-backup-power-plan/",
+        "template": "Drake Blank",
+        "caption_top": "Powering the $10B AI data centre with wind",
+        "caption_bottom": "Powering it with the 'backup plan' until whenever",
+        "alt_text": "Drake meme. Drake rejects the idea of powering Nova Scotia's AI data centre with wind farms and approves of running it on an approved backup power plan because the wind farms won't be ready in time.",
+        "social_post": "Nova Scotia's green AI data centre will run on wind, eventually. In the meantime, please enjoy the temporary backup that is definitely, absolutely temporary.",
+        "hashtags": [
+          "#NovaScotia",
+          "#DataCenters",
+          "#AI",
+          "#Greenwashing"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-22-ai.jpg",
+        "headline": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "source": "TechCrunch AI",
+        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "template": "The Scroll Of Truth",
+        "caption_top": "AI search means far fewer people visit websites",
+        "caption_bottom": "Google: that was an editorial lapse",
+        "alt_text": "Scroll of Truth meme. A man reads a scroll saying AI search means far fewer people visit websites, then angrily throws it away, now labeled as Google calling it an editorial lapse.",
+        "social_post": "Google accidentally told the truth about AI search eating the web, then deleted it and called it a typo. The websites were unavailable for comment, mostly because nobody visits them anymore.",
+        "hashtags": [
+          "#Google",
+          "#AISearch",
+          "#Publishing",
+          "#OpenWeb"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-22-funny.jpg",
+        "headline": "Watch: Deaf cat named Donut is the loudest in the world",
+        "source": "UPI Odd News",
+        "link": "https://www.upi.com/Odd_News/2026/12/22/guinness-world-records-loudest-cat/8321797948063/",
+        "template": "Woman Yelling At Cat",
+        "caption_top": "Me explaining the noise complaints to my landlord",
+        "caption_bottom": "Donut, world's loudest cat, unbothered by feedback",
+        "alt_text": "Woman Yelling At Cat meme. A woman yells about noise complaints to her landlord, while a white cat at a dinner table, labeled Donut, the world's loudest cat, sits completely unbothered.",
+        "social_post": "Donut the cat has achieved what every executive dreams of: maximum volume, zero ability to hear criticism.",
+        "hashtags": [
+          "#Cats",
+          "#OddNews",
+          "#Donut",
+          "#LoudestCat"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "memes": [
       {
