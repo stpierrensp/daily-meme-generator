@@ -1,5 +1,85 @@
 [
   {
+    "date": "2026-12-23",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-23-tech.jpg",
+        "headline": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "template": "No - Yes",
+        "caption_top": "Human friends who are free but busy",
+        "caption_bottom": "A necklace friend that costs $999 a month",
+        "alt_text": "Two-panel No-Yes meme. The top panel rejects free but busy human friends, and the bottom panel happily accepts an AI pendant friend that costs $999 a month.",
+        "social_post": "Loneliness has finally been monetized at the luxury tier. Friendship is now a subscription, and the price is more than your rent's emotional damage.",
+        "hashtags": [
+          "#AI",
+          "#LateStageCapitalism",
+          "#Subscriptions",
+          "#Tech"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-23-us_ca.jpg",
+        "headline": "Bank customers should prepare for ‘disruption,’ European official warns",
+        "source": "Global News",
+        "link": "https://globalnews.ca/news/12204265/bank-customers-should-prepare-for-disruption-european-official-warns/",
+        "template": "This Is Fine",
+        "caption_top": "Regulators: brace for AI attacks on your bank",
+        "caption_bottom": "Me with $43 in checking: this is fine",
+        "alt_text": "This Is Fine meme: a cartoon dog sits calmly drinking coffee in a burning room, under a warning that AI attacks on banks are coming and a note that the viewer has $43 in checking.",
+        "social_post": "European regulators say to prepare for AI-driven bank disruption. Good news: the hackers will be deeply disappointed by my balance.",
+        "hashtags": [
+          "#Banking",
+          "#AI",
+          "#Cybersecurity",
+          "#ThisIsFine"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-23-ai.jpg",
+        "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "source": "TechCrunch AI",
+        "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "template": "You Guys are Getting Paid",
+        "caption_top": "Tens of thousands of AI agents running Anthropic",
+        "caption_bottom": "Wait, you humans are getting paid?",
+        "alt_text": "You Guys Are Getting Paid meme: a surprised character asks 'you guys are getting paid?', framed as the AI agents running Anthropic discovering the humans there still draw salaries.",
+        "social_post": "Reports say AI agents now run Anthropic while the humans try to keep up. Enjoy the paycheck while the agents haven't noticed the line item yet.",
+        "hashtags": [
+          "#AI",
+          "#Anthropic",
+          "#FutureOfWork",
+          "#AIAgents"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-23-funny.jpg",
+        "headline": "Look: Owl attempts to grab chihuahua, crashes into parked car",
+        "source": "UPI Odd News",
+        "link": "https://www.upi.com/Odd_News/2026/12/22/owl-chihuahua-front-grille-car-georgia/2041797954379/",
+        "template": "Bad Luck Brian",
+        "caption_top": "Swoops down to snatch a chihuahua",
+        "caption_bottom": "Gets taken out by a parked car",
+        "alt_text": "Bad Luck Brian meme with a grinning awkward school photo, about an owl that tried to grab a chihuahua and crashed into a parked car.",
+        "social_post": "An owl went for a chihuahua and lost to a car that wasn't even moving. Ambition is great until the parked car shows up.",
+        "hashtags": [
+          "#OddNews",
+          "#Owl",
+          "#Fail"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "memes": [
       {
