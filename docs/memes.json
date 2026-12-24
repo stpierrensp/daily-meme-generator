@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-24",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-24-tech.jpg",
+        "headline": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+        "source": "The Verge",
+        "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+        "template": "Look At Me",
+        "caption_top": "Cybercab arrives with no steering wheel or pedals",
+        "caption_bottom": "Look at me. I am the driver now.",
+        "alt_text": "Look At Me meme: a man stares intently at the camera, captioned as a steering-wheel-less Tesla Cybercab declaring it is the driver now.",
+        "social_post": "Tesla delivered a car with no steering wheel to a private buyer during a federal safety investigation. Your only job now is to sit there and trust the quarterly earnings call.",
+        "hashtags": [
+          "#Tesla",
+          "#Cybercab",
+          "#SelfDriving",
+          "#LateStageCapitalism"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-24-us_ca.jpg",
+        "headline": "Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run",
+        "source": "NYT U.S.",
+        "link": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html",
+        "template": "Bernie Sanders Once Again Asking",
+        "caption_top": "I am once again asking",
+        "caption_bottom": "somebody, anybody, to want this job in 2028",
+        "alt_text": "Bernie Sanders in a winter coat making an appeal, captioned as draft campaigns begging likely 2028 contenders to run for president.",
+        "social_post": "Draft Beshear and Run Ro! are pleading with people to run for president three years early. When the job needs a fan club to fill it, maybe check on the job.",
+        "hashtags": [
+          "#Election2028",
+          "#Politics",
+          "#DraftCampaign"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-24-ai.jpg",
+        "headline": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "source": "TechCrunch AI",
+        "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "template": "Squidward window",
+        "caption_top": "My AI agent scheduling brunch with your AI agent",
+        "caption_bottom": "Me, watching my own social life through a window",
+        "alt_text": "Squidward looking out his window at others having fun, captioned as a person watching their AI agent socialize with friends' AI agents without them.",
+        "social_post": "Meta wants your AI to make plans with your friends' AI. Finally, a social network where the humans can be removed entirely.",
+        "hashtags": [
+          "#Meta",
+          "#AIAgents",
+          "#SocialMedia",
+          "#Loneliness"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-24-funny.jpg",
+        "headline": "Infamous Fyre Festival to return - a decade after disastrous event",
+        "source": "Sky News Strange",
+        "link": "https://news.sky.com/story/infamous-fyre-festival-to-return-a-decade-after-disastrous-event-13622156",
+        "template": "Disaster Girl",
+        "caption_top": "The Bahamas, a decade after Fyre Festival",
+        "caption_bottom": "Fyre Festival: guess who's back",
+        "alt_text": "Disaster Girl meme: a girl smirks at the camera while a house burns behind her, captioned as Fyre Festival announcing its comeback.",
+        "social_post": "Fyre Festival is returning, proving no disaster is too infamous to be rebooted as a brand. Pack your own cheese sandwich.",
+        "hashtags": [
+          "#FyreFestival",
+          "#Comeback",
+          "#ThisIsFine"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "memes": [
       {
