@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-25",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-25-tech.jpg",
+        "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "source": "The Verge",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "template": "Bugs bunny communist",
+        "caption_top": "Meta looking at publishers' articles for AI training",
+        "caption_bottom": "Our content",
+        "alt_text": "Bugs Bunny in a Soviet uniform in front of a red flag, captioned as Meta referring to publishers' articles as 'our content'.",
+        "social_post": "Meta employees knew their AI would starve the publishers it was trained on and kept going anyway. Sharing is caring, as long as it only goes one direction.",
+        "hashtags": [
+          "#Meta",
+          "#AI",
+          "#Journalism",
+          "#Copyright"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-25-us_ca.jpg",
+        "headline": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+        "source": "NYT U.S.",
+        "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+        "template": "Roll Safe Think About It",
+        "caption_top": "Can't lose the AI race to China",
+        "caption_bottom": "if you stay ahead by almost two whole months",
+        "alt_text": "Man tapping his temple with a knowing smirk, captioned about the U.S. extending its AI lead by nearly two months.",
+        "social_post": "Experts say the new chip crackdown buys the U.S. nearly two months in the AI race. Enjoy the brief window before the inevitable.",
+        "hashtags": [
+          "#AIRace",
+          "#Chips",
+          "#ExportControls"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-25-ai.jpg",
+        "headline": "Robots build solar farms as US solar power growth faces labor shortage",
+        "source": "Ars Technica AI",
+        "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+        "template": "They don't know",
+        "caption_top": "The human coworker helping the robot install 600 panels",
+        "caption_bottom": "They don't know I'm training my replacement",
+        "alt_text": "A man standing alone in the corner of a party, captioned as the human coworker of a solar-panel robot who knows he's training his replacement.",
+        "social_post": "Robots now install 600 solar panels a day 'in tandem with a human coworker.' Tandem is doing a lot of work in that sentence, and so is the human, for now.",
+        "hashtags": [
+          "#Automation",
+          "#Robots",
+          "#SolarPower",
+          "#FutureOfWork"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-25-funny.jpg",
+        "headline": "Drivers sue Mercedes-Benz and allege car's logo gave them burns",
+        "source": "Sky News Strange",
+        "link": "https://news.sky.com/story/drivers-sue-mercedes-benz-and-allege-cars-logo-gave-them-burns-13571282",
+        "template": "Always Has Been",
+        "caption_top": "Wait, Mercedes drivers are branded by the logo?",
+        "caption_bottom": "Always has been",
+        "alt_text": "Two astronauts looking at Earth, one holding a gun behind the other, captioned about Mercedes owners getting burned by the AMG logo on their seats.",
+        "social_post": "Drivers say the AMG logo on their Mercedes seats gave them burns. Brand loyalty has never been so literal.",
+        "hashtags": [
+          "#MercedesBenz",
+          "#LuxuryProblems",
+          "#Lawsuit"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "memes": [
       {
