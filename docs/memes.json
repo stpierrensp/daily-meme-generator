@@ -1,5 +1,86 @@
 [
   {
+    "date": "2026-12-26",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-26-tech.jpg",
+        "headline": "VMware now requires “entitlement-verified logins” to access support articles",
+        "source": "Ars Technica",
+        "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "template": "One Does Not Simply",
+        "caption_top": "One does not simply read a VMware help article",
+        "caption_bottom": "without proving to Broadcom you paid for the privilege",
+        "alt_text": "Boromir from Lord of the Rings making a circle with his fingers, captioned: One does not simply read a VMware help article without proving to Broadcom you paid for the privilege.",
+        "social_post": "Broadcom now gates VMware support articles behind entitlement-verified logins for 'platform security.' Nothing says secure like making sure the documentation can't get out without a receipt.",
+        "hashtags": [
+          "#VMware",
+          "#Broadcom",
+          "#EnterpriseIT",
+          "#LateStageCapitalism"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-26-us_ca.jpg",
+        "headline": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll",
+        "source": "Global News",
+        "link": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/",
+        "template": "Waiting Skeleton",
+        "caption_top": "Canada holding off on a US trade deal until things calm down",
+        "caption_bottom": "Canadian trade negotiators, still at the table, any day now",
+        "alt_text": "A skeleton sitting on a bench covered in cobwebs, captioned: Canada holding off on a US trade deal until things calm down. Canadian trade negotiators, still at the table, any day now.",
+        "social_post": "55% of Canadians want to delay a US trade deal until the current administration is over. Bold strategy: just outlive the tariffs.",
+        "hashtags": [
+          "#Canada",
+          "#Tariffs",
+          "#TradeDeal",
+          "#cdnpoli"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-26-ai.jpg",
+        "headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "source": "TechCrunch AI",
+        "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "template": "UNO Draw 25 Cards",
+        "caption_top": "Stop building the AI you say is smarter than people, or draw 25",
+        "caption_bottom": "Sam Altman, proposing a new federal agency instead",
+        "alt_text": "A man holding a huge hand of UNO cards next to a card reading: Stop building the AI you say is smarter than people, or draw 25. The man is labeled Sam Altman, proposing a new federal agency instead.",
+        "social_post": "Sam Altman says models are now smarter than people and safety needs federal attention. Someone should really stop the guy building them. Anyway, he'll take the agency.",
+        "hashtags": [
+          "#AI",
+          "#SamAltman",
+          "#OpenAI",
+          "#AISafety"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-26-funny.jpg",
+        "headline": "Watch: Japanese robot solves Rubik's cube in .081 seconds",
+        "source": "UPI Odd News",
+        "link": "https://www.upi.com/Odd_News/2026/12/24/japan-guinness-world-records-robot-puzzle-cube/9321798117045/",
+        "template": "whe i'm in a competition and my opponent is",
+        "caption_top": "Me entering the 2027 job market with a degree and hope",
+        "caption_bottom": "My competition: a robot that solves a Rubik's cube in 0.081 seconds",
+        "alt_text": "Competition meme format, captioned: Me entering the 2027 job market with a degree and hope. My competition: a robot that solves a Rubik's cube in 0.081 seconds.",
+        "social_post": "A Japanese robot just solved a Rubik's cube in 0.081 seconds. Great, now it can beat me at puzzles and at my job interview.",
+        "hashtags": [
+          "#Robots",
+          "#Automation",
+          "#FutureOfWork",
+          "#RubiksCube"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "memes": [
       {
