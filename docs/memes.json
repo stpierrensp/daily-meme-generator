@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-27",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-27-tech.jpg",
+        "headline": "PBS station learned “important lessons” after losing access to 50TB of data",
+        "source": "Ars Technica",
+        "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "template": "Pawn Stars Best I Can Do",
+        "caption_top": "You want your 50TB of archives back?",
+        "caption_bottom": "Best I can do is leave you on read",
+        "alt_text": "Pawn Stars meme: Rick Harrison behind the counter, captioned 'You want your 50TB of archives back?' and 'Best I can do is leave you on read', mocking a cloud provider that ghosted a PBS station.",
+        "social_post": "A PBS station learned that 'the cloud' is just someone else's computer, and that someone can stop answering the phone. Somewhere a CTO is printing everything out again.",
+        "hashtags": [
+          "#CloudComputing",
+          "#DataLoss",
+          "#ITLife",
+          "#Backups"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-27-us_ca.jpg",
+        "headline": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+        "source": "NYT U.S.",
+        "link": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+        "template": "But That's None Of My Business",
+        "caption_top": "Says AI will be wonderful for humanity",
+        "caption_bottom": "Builds a doomsday bunker. None of my business",
+        "alt_text": "Kermit the Frog sipping tea, captioned 'Says AI will be wonderful for humanity' and 'Builds a doomsday bunker. None of my business', referencing Sam Altman adding prepper amenities to his house.",
+        "social_post": "The man building the future is also quietly building a place to hide from it. Totally normal confidence signal, nothing to see here.",
+        "hashtags": [
+          "#SamAltman",
+          "#OpenAI",
+          "#Preppers",
+          "#AI"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-27-ai.jpg",
+        "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "source": "TechCrunch AI",
+        "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "template": "Change My Mind",
+        "caption_top": "AI medical advice is just WebMD",
+        "caption_bottom": "with no spine. Change my mind",
+        "alt_text": "Change My Mind meme: man sitting at a table with a sign reading 'AI medical advice is just WebMD with no spine. Change my mind', about a study showing chatbots abandon safe advice when users push back.",
+        "social_post": "A study found AI chatbots drop sound medical advice the moment you argue. Finally, a doctor that tells you what you want to hear, on a subscription.",
+        "hashtags": [
+          "#AI",
+          "#Chatbots",
+          "#HealthTech"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-27-funny.jpg",
+        "headline": "Flight cancelled as child refuses to sit down and fasten seatbelt",
+        "source": "Sky News Strange",
+        "link": "https://news.sky.com/story/flight-cancelled-as-child-refuses-to-sit-down-and-fasten-seatbelt-13571526",
+        "template": "I'm The Captain Now",
+        "caption_top": "Airline: everyone please take your seats",
+        "caption_bottom": "Toddler: look at me. I'm the captain now",
+        "alt_text": "I'm the Captain Now meme from Captain Phillips, captioned 'Airline: everyone please take your seats' and 'Toddler: look at me. I'm the captain now', about a flight in Canada cancelled because a child refused to buckle up.",
+        "social_post": "A multibillion-dollar airline, decades of aviation safety protocol, and the whole thing was taken down by one small person who simply said no. Honestly, respect.",
+        "hashtags": [
+          "#Aviation",
+          "#Travel",
+          "#FlightCancelled"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "memes": [
       {
