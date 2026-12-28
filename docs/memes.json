@@ -1,5 +1,124 @@
 [
   {
+    "date": "2026-12-28",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-28-tech.jpg",
+        "headline": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+        "source": "Ars Technica",
+        "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+        "template": "Oprah You Get A",
+        "caption_top": "You get a NemesIIS exploit!",
+        "caption_bottom": "Everybody gets a NemesIIS exploit! Most won't even know it!",
+        "alt_text": "Oprah Winfrey on stage, arms raised excitedly, shouting that everyone in the audience gets a prize, captioned as handing out Windows vulnerability exploits.",
+        "social_post": "Thousands of organizations have been hacked through one Windows flaw, and many of them will find out from a ransom note. Patch Tuesday is just a suggestion now.",
+        "hashtags": [
+          "#CyberSecurity",
+          "#Windows",
+          "#NemesIIS",
+          "#PatchYourServers"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-28-us_ca.jpg",
+        "headline": "Most Canadians have taken out cash in case of cyberattack: poll",
+        "source": "Global News",
+        "link": "https://globalnews.ca/news/12207731/cash-on-hand-cyberattack-polling/",
+        "template": "Drake Hotline Bling",
+        "caption_top": "Tap to pay, online banking, digital wallets",
+        "caption_bottom": "A shoebox of cash in case the next cyberattack hits",
+        "alt_text": "Drake looking away in disgust from modern digital payments, then smiling and pointing approvingly at keeping a shoebox of cash for emergencies.",
+        "social_post": "Most Canadians now keep cash on hand in case the banks get hacked. We've modernized all the way back to the mattress.",
+        "hashtags": [
+          "#Cyberattack",
+          "#Canada",
+          "#CashIsKing",
+          "#ThisIsFine"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-28-ai.jpg",
+        "headline": "The night sky is not your server farm",
+        "source": "The Verge AI",
+        "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "template": "Imagination Spongebob",
+        "caption_top": "Voters: no new data centers anywhere near us",
+        "caption_bottom": "Tech billionaires: ORBIT",
+        "alt_text": "SpongeBob holding his hands apart with a rainbow between them, captioned as tech billionaires suggesting putting data centers in space after voters rejected them on Earth.",
+        "social_post": "Everyone voted against data centers in their backyard, so the plan is to put them in the sky's backyard. Can't hold a zoning meeting in low Earth orbit.",
+        "hashtags": [
+          "#AI",
+          "#DataCenters",
+          "#SpaceX",
+          "#LateStageCapitalism"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-28-funny.jpg",
+        "headline": "Letter mailed in 1967 finally arrives at Toronto address",
+        "source": "UPI Odd News",
+        "link": "https://www.upi.com/Odd_News/2026/12/28/canada-toronto-letter-1967-late-delivery/6101798474691/",
+        "template": "Monkey Puppet",
+        "caption_top": "Letter mailed in 1967 finally arrives in Toronto:",
+        "caption_bottom": "'Hope this finds you well'",
+        "alt_text": "Puppet monkey awkwardly glancing sideways, reacting to a letter from 1967 opening with a cheerful greeting after arriving almost 60 years late.",
+        "social_post": "A letter mailed in 1967 has finally reached its Toronto address. Still faster than my insurance claim.",
+        "hashtags": [
+          "#CanadaPost",
+          "#OddNews",
+          "#Toronto",
+          "#ShippingDelays"
+        ]
+      },
+      {
+        "category": "relationships",
+        "category_label": "Relationships",
+        "image": "memes/2026-12-28-relationships.jpg",
+        "headline": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+        "source": "Guardian Dating",
+        "link": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+        "template": "Bernie I Am Once Again Asking For Your Support",
+        "caption_top": "Gen Z planning a first date in this economy",
+        "caption_bottom": "I am once again asking if we can just walk around Costco",
+        "alt_text": "Bernie Sanders in a winter coat making his once again asking appeal, captioned as a young person proposing a free Costco stroll as a date.",
+        "social_post": "Gen Z is opting for cheaper dates thanks to inflation. Nothing says romance like splitting a free sample and a mutual fear of rent.",
+        "hashtags": [
+          "#Dating",
+          "#GenZ",
+          "#InThisEconomy",
+          "#Inflation"
+        ]
+      },
+      {
+        "category": "gym",
+        "category_label": "Gym",
+        "image": "memes/2026-12-28-gym.jpg",
+        "headline": "English man aged 98 becomes oldest person to complete 25 push-ups - video",
+        "source": "Guardian Fitness",
+        "link": "https://www.theguardian.com/society/video/2026/dec/15/english-man-aged-98-becomes-oldest-person-to-complete-25-push-ups-video",
+        "template": "Tuxedo Winnie The Pooh",
+        "caption_top": "Staying fit so you can enjoy retirement",
+        "caption_bottom": "Staying fit so you can keep working until you're 98",
+        "alt_text": "Winnie the Pooh in a plain red shirt next to fancy tuxedo Pooh, contrasting staying fit for retirement with staying fit to keep working until age 98.",
+        "social_post": "A 98-year-old just knocked out 25 push-ups. Inspiring, and also a preview of the physical fitness requirements for my eventual retirement age.",
+        "hashtags": [
+          "#Fitness",
+          "#PushUps",
+          "#Retirement",
+          "#GymMotivation"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "memes": [
       {
