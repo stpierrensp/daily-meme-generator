@@ -1,6 +1,6 @@
 # Daily Meme Generator
 
-Turns current news into **4 dark-humor memes every day**, one per category, so you can
+Turns current news into **6 dark-humor memes every day**, one per category, so you can
 pick your favorite to share:
 
 | Category | Sources |
@@ -9,6 +9,8 @@ pick your favorite to share:
 | US/Canada News | NYT U.S., NPR, CBC, Global News |
 | AI | Ars Technica AI, TechCrunch AI, The Verge AI, Wired AI |
 | Funny | UPI Odd News, Sky News Strange |
+| Relationships | Guardian Relationships, Guardian Dating, Psychology Today |
+| Gym | Muscle & Fitness, Breaking Muscle, Guardian Fitness |
 
 1. Pulls headlines for each category from public RSS/Atom feeds.
 2. Claude picks the most meme-able story per category, chooses a different Imgflip template
@@ -24,9 +26,9 @@ pick your favorite to share:
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 export ANTHROPIC_API_KEY=sk-ant-...      # from console.anthropic.com
-.venv/bin/python -m memegen                  # today's 4 memes -> docs/memes/YYYY-MM-DD-<category>.jpg
+.venv/bin/python -m memegen                  # today's memes   -> docs/memes/YYYY-MM-DD-<category>.jpg
 .venv/bin/python -m memegen --force          # regenerate all 4
-.venv/bin/python -m memegen --category ai    # regenerate one (tech, us_ca, ai, funny)
+.venv/bin/python -m memegen --category ai    # regenerate one (tech, us_ca, ai, funny, relationships, gym)
 .venv/bin/python -m memegen --dry-run    # test rendering without calling Claude
 ```
 
@@ -38,7 +40,7 @@ Preview the gallery: `python3 -m http.server -d docs 8000` then open http://loca
 - Requires repo secret `ANTHROPIC_API_KEY`.
 - Run it on demand from the **Actions** tab -> *Daily memes* -> *Run workflow*; tick
   *email only* to resend the email, pick a
-  category to regenerate just that one, or tick *force* to redo all four.
+  category to regenerate just that one, or tick *force* to redo all of them.
 
 ## Email notification
 

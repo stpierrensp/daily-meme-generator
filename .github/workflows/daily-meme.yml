@@ -14,7 +14,7 @@ on:
         description: "Or regenerate just one category"
         type: choice
         default: all
-        options: [all, tech, us_ca, ai, funny]
+        options: [all, tech, us_ca, ai, funny, relationships, gym]
       email_only:
         description: "Just resend today's email (no new memes)"
         type: boolean

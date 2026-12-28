@@ -25,6 +25,8 @@ doom are fair game.
 disasters, abuse, or serious illness the punchline; skip those stories entirely. No jokes \
 targeting people for race, religion, gender, sexuality, or disability. Political stories are \
 fine if the joke is about the situation, not cheap partisan mockery.
+- Relationship memes: dating apps, mixed signals, and the everyday chaos between partners are \
+fair game, as long as it's relatable to both sides and doesn't put down men or women as a group.
 
 Writing each meme:
 - Pick the most meme-able headline in its category.

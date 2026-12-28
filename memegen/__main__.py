@@ -1,8 +1,8 @@
-"""Generate today's news memes: one per category (Tech, US/Canada, AI, Funny).
+"""Generate today's news memes: one per category (Tech, US/Canada, AI, Funny, Relationships, Gym).
 
 Usage:
-    python -m memegen                    # generate today's 4 memes (skips if they exist)
-    python -m memegen --force            # regenerate all 4 of today's memes
+    python -m memegen                    # generate today's memes (skips if they exist)
+    python -m memegen --force            # regenerate all of today's memes
     python -m memegen --category ai      # regenerate just one category for today
     python -m memegen --dry-run          # no Claude call; placeholder captions to test rendering
 """

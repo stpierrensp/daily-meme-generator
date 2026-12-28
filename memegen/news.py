@@ -43,6 +43,22 @@ CATEGORIES: dict[str, dict] = {
             "Sky News Strange": "https://feeds.skynews.com/feeds/rss/strange.xml",
         },
     },
+    "relationships": {
+        "label": "Relationships",
+        "feeds": {
+            "Guardian Relationships": "https://www.theguardian.com/lifeandstyle/relationships/rss",
+            "Guardian Dating": "https://www.theguardian.com/lifeandstyle/dating/rss",
+            "Psychology Today": "https://www.psychologytoday.com/us/front/feed",
+        },
+    },
+    "gym": {
+        "label": "Gym",
+        "feeds": {
+            "Muscle & Fitness": "https://www.muscleandfitness.com/feed/",
+            "Breaking Muscle": "https://breakingmuscle.com/feed/",
+            "Guardian Fitness": "https://www.theguardian.com/lifeandstyle/fitness/rss",
+        },
+    },
 }
 
 USER_AGENT = "daily-meme-generator/1.0"
