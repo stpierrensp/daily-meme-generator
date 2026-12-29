@@ -1,5 +1,119 @@
 [
   {
+    "date": "2026-12-29",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-29-tech.jpg",
+        "headline": "PlayStation has been training AI on your personal data for months",
+        "source": "The Verge",
+        "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "template": "George Bush 9/11",
+        "caption_top": "Sir, Sony just told PlayStation users about AI training",
+        "caption_bottom": "It started months ago. With their data.",
+        "alt_text": "",
+        "social_post": "Sony politely informed PlayStation owners their data was feeding its AI, roughly several months after it started eating. Consent is just a notification with a time machine.",
+        "hashtags": [
+          "#PlayStation",
+          "#Privacy",
+          "#AI",
+          "#DataHarvest"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-29-us_ca.jpg",
+        "headline": "Tim Hortons gets fancier treatment in South Korea than Canada, part of a lavish makeover",
+        "source": "CBC",
+        "link": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960?cmp=rss",
+        "template": "I Bet He's Thinking About Other Women",
+        "caption_top": "Canadians: I bet he's thinking about other countries",
+        "caption_bottom": "Tim Hortons: Korea gets the lavish makeover. You get a double-double.",
+        "alt_text": "I Bet He's Thinking About Other Women meme. A woman lying in bed looks suspicious, captioned as Canadians worrying. The man beside her, labeled Tim Hortons, is thinking about giving South Korea a fancier store while Canada gets the usual coffee.",
+        "social_post": "Tim Hortons gave South Korea a luxury makeover while Canada gets the same beige box and a lukewarm double-double. Loyalty is rewarded with exactly nothing, as is tradition.",
+        "hashtags": [
+          "#TimHortons",
+          "#Canada",
+          "#BrandLoyalty"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-29-ai.jpg",
+        "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "source": "The Verge AI",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "template": "Grant Gustin over grave",
+        "caption_top": "Rabbit announcing a 'rebirth' with agentic OS3",
+        "caption_bottom": "The R1 in your junk drawer since launch week",
+        "alt_text": "Grant Gustin over grave meme. A man labeled Rabbit announcing a rebirth with its OS3 update stands solemnly over a grave labeled as the R1 gadget forgotten in a junk drawer since launch week.",
+        "social_post": "Rabbit says the R1 has been reborn as an agentic operating system. Bold of them to assume anyone remembers where they buried it.",
+        "hashtags": [
+          "#RabbitR1",
+          "#AIGadgets",
+          "#TechGraveyard"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-29-funny.jpg",
+        "headline": "Dentist accepting Pokémon cards as payment for procedures",
+        "source": "UPI Odd News",
+        "link": "https://www.upi.com/Odd_News/2026/12/29/latam-mexico-dentist-pokemon-cards/5191798556971/",
+        "template": "Futurama Fry",
+        "caption_top": "Not sure if dental plan",
+        "caption_bottom": "Or my childhood binder of holographic Charizards",
+        "alt_text": "Futurama Fry meme. Fry squints suspiciously, unsure whether his dental plan is real insurance or just his childhood binder of holographic Charizard Pokemon cards.",
+        "social_post": "A dentist is now accepting Pokemon cards as payment, which is somehow still more coherent than American dental insurance. Gotta fill 'em all.",
+        "hashtags": [
+          "#Pokemon",
+          "#Dentist",
+          "#LateStageCapitalism"
+        ]
+      },
+      {
+        "category": "relationships",
+        "category_label": "Relationships",
+        "image": "memes/2026-12-29-relationships.jpg",
+        "headline": "Romantic partners offer only modest boost to life satisfaction, study finds",
+        "source": "Guardian Relationships",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/20/romantic-partners-life-satisfaction-study",
+        "template": "Megamind no bitches",
+        "caption_top": "No partner?",
+        "caption_bottom": "Study says that's only a modest loss",
+        "alt_text": "Megamind no bitches meme. Megamind leans in smugly asking 'No partner?', followed by the punchline that a study says romantic partners only give a modest boost to life satisfaction.",
+        "social_post": "Scientists confirm a romantic partner gives only a modest boost to life satisfaction. Finally, data to justify the hours spent swiping into the void.",
+        "hashtags": [
+          "#Dating",
+          "#Relationships",
+          "#SingleLife"
+        ]
+      },
+      {
+        "category": "gym",
+        "category_label": "Gym",
+        "image": "memes/2026-12-29-gym.jpg",
+        "headline": "Five minutes of vigorous activity a day linked to 50% lower risk of dementia",
+        "source": "Guardian Fitness",
+        "link": "https://www.theguardian.com/society/2026/dec/09/dementia-risk-vigorous-activity-exercise-study",
+        "template": "Sleeping Shaq",
+        "caption_top": "My ambitious hour-long New Year workout plan",
+        "caption_bottom": "Science saying five vigorous minutes a day helps",
+        "alt_text": "Sleeping Shaq meme. Shaq sleeps uninterested next to the caption about an ambitious hour-long New Year workout plan, then wakes up alert at the news that five vigorous minutes a day is linked to big brain health benefits.",
+        "social_post": "Five minutes of vigorous activity a day is linked to a 50% lower dementia risk. The bar for self-improvement has never been lower, and we will still find a way to trip over it.",
+        "hashtags": [
+          "#Fitness",
+          "#NewYearsResolution",
+          "#BrainHealth"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "memes": [
       {
