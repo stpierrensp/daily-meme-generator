@@ -1,5 +1,121 @@
 [
   {
+    "date": "2026-12-30",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-30-tech.jpg",
+        "headline": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+        "source": "Ars Technica",
+        "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "template": "0 days without (Lenny, Simpsons)",
+        "caption_top": "Days since Backblaze accidentally added a tracking pixel: 0",
+        "caption_bottom": "Previous record: also an accident, also a pixel",
+        "alt_text": "Simpsons meme of Lenny resetting a workplace safety sign to zero days without an accident, captioned about Backblaze accidentally adding tracking pixels again.",
+        "social_post": "Your backup provider keeps your files safe and shares your file names with LinkedIn. Redundancy, technically.",
+        "hashtags": [
+          "#Backblaze",
+          "#Privacy",
+          "#DataLeak",
+          "#TechFail"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-30-us_ca.jpg",
+        "headline": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
+        "source": "NYT U.S.",
+        "link": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+        "template": "Anime Girl Hiding from Terminator",
+        "caption_top": "Supreme Court justices",
+        "caption_bottom": "Any member of the public who hasn't been pre-screened",
+        "alt_text": "Anime girl hiding behind a wall from the Terminator. The girl is labeled Supreme Court justices; the Terminator is labeled an unscreened member of the public.",
+        "social_post": "The highest court in the land, now available only to pre-approved, like-minded audiences. Lifetime appointment, zero eye contact.",
+        "hashtags": [
+          "#SupremeCourt",
+          "#SCOTUS",
+          "#Democracy"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-30-ai.jpg",
+        "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "source": "The Verge AI",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "template": "Hide the Pain Harold",
+        "caption_top": "Meta's AI chief: humans are stupid and won't need to work",
+        "caption_bottom": "Me, a human, with rent due on the 1st",
+        "alt_text": "Hide the Pain Harold forcing a smile, captioned with Meta's AI chief calling humans stupid and predicting a jobless future, while the viewer still has rent due.",
+        "social_post": "Good news: the post-work utopia is coming. Bad news: nobody mentioned who pays the landlord.",
+        "hashtags": [
+          "#AI",
+          "#Meta",
+          "#FutureOfWork",
+          "#LateStageCapitalism"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-30-funny.jpg",
+        "headline": "Baby born aboard plane offered 18 years of free flights",
+        "source": "UPI Odd News",
+        "link": "https://www.upi.com/Odd_News/2026/12/29/france-air-caraibes-baby-born-on-plane-free-flights/4121798559241/",
+        "template": "Drake Blank",
+        "caption_top": "Saving for years to afford plane tickets",
+        "caption_bottom": "Getting born at 35,000 feet for 18 years of free flights",
+        "alt_text": "Drake meme: Drake rejects saving money for plane tickets and approves being born on a plane to get 18 years of free flights.",
+        "social_post": "An airline finally found a loyalty program that beats checked bag fees: being born mid-flight. The rest of us remain in economy, forever.",
+        "hashtags": [
+          "#Airlines",
+          "#FreeFlights",
+          "#OddNews"
+        ]
+      },
+      {
+        "category": "relationships",
+        "category_label": "Relationships",
+        "image": "memes/2026-12-30-relationships.jpg",
+        "headline": "Forget the seven-year itch: 20 years is the real danger zone for a marriage. But this advice could help | Philippa Perry",
+        "source": "Guardian Relationships",
+        "link": "https://www.theguardian.com/commentisfree/2026/dec/26/marriage-20-years-divorce-advice-reasons-why",
+        "template": "Here it comes",
+        "caption_top": "Couples celebrating surviving the seven-year itch",
+        "caption_bottom": "The 20-year danger zone, loading slowly in the distance",
+        "alt_text": "Here It Comes meme showing a figure ominously approaching, labeled the 20-year marriage danger zone, as couples celebrate beating the seven-year itch.",
+        "social_post": "You beat the seven-year itch? Cute. The real boss fight unlocks at year 20.",
+        "hashtags": [
+          "#Marriage",
+          "#Relationships",
+          "#LongTermLove"
+        ]
+      },
+      {
+        "category": "gym",
+        "category_label": "Gym",
+        "image": "memes/2026-12-30-gym.jpg",
+        "headline": "Alan Aragon Reveals 3 Rules to ‘Holiday-Proof’ Your Physique",
+        "source": "Muscle & Fitness",
+        "link": "https://www.muscleandfitness.com/workouts/workout-tips/alan-aragon-reveals-3-rules-to-holiday-proof-your-physique/",
+        "template": "Evil Kermit",
+        "caption_top": "Me: follow the 3 rules to holiday-proof your physique",
+        "caption_bottom": "Also me: the leftover pie is technically a carb load",
+        "alt_text": "Evil Kermit meme: Kermit urges following rules to holiday-proof your physique while hooded dark Kermit insists leftover pie counts as carb loading.",
+        "social_post": "Expert-approved rules for surviving the holidays, versus the pie in the fridge whispering your name at 1 a.m.",
+        "hashtags": [
+          "#GymLife",
+          "#HolidayGains",
+          "#Fitness",
+          "#CarbLoad"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "memes": [
       {
