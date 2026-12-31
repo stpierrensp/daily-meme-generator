@@ -1,5 +1,118 @@
 [
   {
+    "date": "2026-12-31",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2026-12-31-tech.jpg",
+        "headline": "How to get the AI pop-ups in your Google Docs to go away",
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "template": "Mocking Spongebob",
+        "caption_top": "Me: tries to type one sentence in Google Docs",
+        "caption_bottom": "wOuLd YoU lIkE gEmInI tO wRiTe ThAt FoR yOu",
+        "alt_text": "Mocking SpongeBob meme: SpongeBob bent over like a chicken, mimicking a pushy AI pop-up that offers to write for you while you are just trying to type.",
+        "social_post": "We now need a step-by-step tutorial just to be left alone with our own thoughts. Progress.",
+        "hashtags": [
+          "#GoogleDocs",
+          "#Gemini",
+          "#AIFatigue"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2026-12-31-us_ca.jpg",
+        "headline": "In a Washington Suburb, an End to a War Over Décor",
+        "source": "NYT U.S.",
+        "link": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
+        "template": "Absolute Cinema",
+        "caption_top": "One man and his bird feeders vs. the HOA",
+        "caption_bottom": "Six years. $40,000. The birds won.",
+        "alt_text": "Absolute Cinema meme: a director holding up his hands in awe, presented as a review of a six-year HOA war over bird feeders that cost one man $40,000.",
+        "social_post": "He lost $40,000 and six years of his life to an HOA, but the birds got fed. The only real winners in America have wings.",
+        "hashtags": [
+          "#HOA",
+          "#AbsoluteCinema",
+          "#Suburbia"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2026-12-31-ai.jpg",
+        "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "source": "The Verge AI",
+        "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "template": "Friendship ended",
+        "caption_top": "Friendship ended with Camera Coach",
+        "caption_bottom": "Now next year's hyped AI feature is my best friend",
+        "alt_text": "Friendship Ended meme: a man declares his friendship over with Google's Camera Coach feature and names whatever AI feature launches next as his new best friend, until it is cancelled too.",
+        "social_post": "Google announced another AI feature's funeral by email. Don't get attached to anything on your Pixel, including the Pixel.",
+        "hashtags": [
+          "#Google",
+          "#Pixel",
+          "#GoogleGraveyard"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2026-12-31-funny.jpg",
+        "headline": "Watch: Bird gets into seafood case at Texas store, steals a shrimp",
+        "source": "UPI Odd News",
+        "link": "https://www.upi.com/Odd_News/2026/12/31/bird-H-E-B-store-frisco-texas/1591798727052/",
+        "template": "Y'all Got Any More Of That",
+        "caption_top": "Bird who just raided a Texas seafood case",
+        "caption_bottom": "Y'all got any more of that shrimp",
+        "alt_text": "Y'all Got Any More Of That meme: a jittery man leaning in asking for more, standing in for a bird that broke into a grocery store seafood case and stole a shrimp.",
+        "social_post": "Grocery prices got so bad even the birds are shoplifting now. Honestly, respect.",
+        "hashtags": [
+          "#OddNews",
+          "#Shrimp",
+          "#GroceryPrices"
+        ]
+      },
+      {
+        "category": "relationships",
+        "category_label": "Relationships",
+        "image": "memes/2026-12-31-relationships.jpg",
+        "headline": "You be the judge: should my wife stop leaving cups all over the house?",
+        "source": "Guardian Relationships",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/31/you-be-the-judge-should-my-wife-stop-leaving-cups-all-over-the-house",
+        "template": "X, X Everywhere",
+        "caption_top": "Cups",
+        "caption_bottom": "Cups everywhere",
+        "alt_text": "X, X Everywhere meme: Buzz Lightyear gesturing outward to Woody, showing a house where half-finished cups have been left on every available surface.",
+        "social_post": "Every household has a cup person and a person who silently collects the cups while plotting. You know which one you are.",
+        "hashtags": [
+          "#Relationships",
+          "#Marriage",
+          "#Cups"
+        ]
+      },
+      {
+        "category": "gym",
+        "category_label": "Gym",
+        "image": "memes/2026-12-31-gym.jpg",
+        "headline": "Bad Bunny Tops Workout Playlists, According to End of Year Survey",
+        "source": "Muscle & Fitness",
+        "link": "https://www.muscleandfitness.com/features/feature-news/bad-bunny-tops-workout-playlists-according-to-end-of-year-survey/",
+        "template": "The Scroll Of Truth",
+        "caption_top": "Your 2026 gym recap is here",
+        "caption_bottom": "You checked in 3 times. All in January.",
+        "alt_text": "Scroll of Truth meme: a man unrolls an ancient scroll revealing his gym recap shows only three visits all year, all in January, and recoils in horror.",
+        "social_post": "Planet Fitness now does a year-in-review, so you can watch your membership fee outwork you in high definition.",
+        "hashtags": [
+          "#PlanetFitness",
+          "#GymLife",
+          "#NewYearNewMe"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "memes": [
       {
