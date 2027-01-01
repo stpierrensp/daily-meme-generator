@@ -1,5 +1,118 @@
 [
   {
+    "date": "2027-01-01",
+    "memes": [
+      {
+        "category": "tech",
+        "category_label": "Tech",
+        "image": "memes/2027-01-01-tech.jpg",
+        "headline": "Google raises Pixel 11 prices by up to $350",
+        "source": "The Verge",
+        "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+        "template": "Bernie Sanders Once Again Asking",
+        "caption_top": "Google: I am once again asking",
+        "caption_bottom": "for $350 more for basically the same phone",
+        "alt_text": "Bernie Sanders in a winter coat and mittens, captioned as Google once again asking customers for $350 more for the Pixel 11.",
+        "social_post": "Pixel 11 now costs up to $350 more. The AI features are free until they quietly get deleted.",
+        "hashtags": [
+          "#Pixel11",
+          "#Google",
+          "#LateStageCapitalism"
+        ]
+      },
+      {
+        "category": "us_ca",
+        "category_label": "US/Canada News",
+        "image": "memes/2027-01-01-us_ca.jpg",
+        "headline": "Zebra on the loose in southern Ontario, police say",
+        "source": "Global News",
+        "link": "https://globalnews.ca/news/12212010/zebra-southern-ontario-police/",
+        "template": "Squidward window",
+        "caption_top": "Me, stuck inside paying bills in 2027",
+        "caption_bottom": "The zebra loose in Hamilton with zero obligations",
+        "alt_text": "Squidward gazing enviously out his window at SpongeBob having fun, captioned as a person stuck paying bills watching an escaped zebra roam free in Hamilton.",
+        "social_post": "A zebra escaped in Hamilton and is now the only free creature left in the economy. Police ask the public to keep their distance. Understandable, it has no rent.",
+        "hashtags": [
+          "#Hamilton",
+          "#Zebra",
+          "#Ontario"
+        ]
+      },
+      {
+        "category": "ai",
+        "category_label": "AI",
+        "image": "memes/2027-01-01-ai.jpg",
+        "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "source": "The Verge AI",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "template": "Star Wars Yoda",
+        "caption_top": "Sent your chats and location for two years, we did",
+        "caption_bottom": "Unintentionally, hmm",
+        "alt_text": "Yoda speaking wisely, captioned as an AI company admitting it sent chat titles and location data to a third party for two years, unintentionally.",
+        "social_post": "Anthropic says it accidentally shared Claude chat titles and location data with a fraud platform for two years. Two whole years of accident. Impressive consistency.",
+        "hashtags": [
+          "#Privacy",
+          "#AI",
+          "#DataLeak"
+        ]
+      },
+      {
+        "category": "funny",
+        "category_label": "Funny",
+        "image": "memes/2027-01-01-funny.jpg",
+        "headline": "Infamous Fyre Festival to return - a decade after disastrous event",
+        "source": "Sky News Strange",
+        "link": "https://news.sky.com/story/infamous-fyre-festival-to-return-a-decade-after-disastrous-event-13622156",
+        "template": "Leonardo Dicaprio Cheers",
+        "caption_top": "Fyre Festival is coming back",
+        "caption_bottom": "Cheers to everyone who learned absolutely nothing",
+        "alt_text": "Leonardo DiCaprio raising a champagne glass in a toast, captioned as a toast to Fyre Festival returning and to everyone who learned nothing.",
+        "social_post": "Fyre Festival is returning a decade later. Finally, a chance to be stranded on an island with a sad cheese sandwich again, but at 2027 prices.",
+        "hashtags": [
+          "#FyreFestival",
+          "#HistoryRepeats",
+          "#ThisIsFine"
+        ]
+      },
+      {
+        "category": "relationships",
+        "category_label": "Relationships",
+        "image": "memes/2027-01-01-relationships.jpg",
+        "headline": "Is This Sneaky Type of Anxiety Robbing Your Peace?",
+        "source": "Psychology Today",
+        "link": "https://www.psychologytoday.com/us/blog/rethink-your-way-to-the-good-life/202612/is-this-sneaky-type-of-anxiety-robbing-your-peace",
+        "template": "Types of Headaches meme",
+        "caption_top": "Types of anxiety: speculative, social, general",
+        "caption_bottom": "When they reply 'ok.' instead of 'ok' and you spiral",
+        "alt_text": "Types of Headaches meme diagram showing different anxieties, with the worst labeled as spiraling because a partner replied 'ok.' with a period.",
+        "social_post": "Psychologists named speculative anxiety. Everyone who has ever analyzed a period at the end of a text from their partner just felt seen.",
+        "hashtags": [
+          "#Overthinking",
+          "#Dating",
+          "#Anxiety"
+        ]
+      },
+      {
+        "category": "gym",
+        "category_label": "Gym",
+        "image": "memes/2027-01-01-gym.jpg",
+        "headline": "What’s behind the rise of the ROM (ripped older man)?",
+        "source": "Guardian Fitness",
+        "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/rise-of-ripped-older-man-get-fit-later-life",
+        "template": "AJ Styles & Undertaker",
+        "caption_top": "25-year-old gym bros flexing in the mirror",
+        "caption_bottom": "The 58-year-old ROM warming up with their max",
+        "alt_text": "AJ Styles surprised as the Undertaker appears behind him, captioned as young gym bros being overshadowed by a ripped older man using their max as a warm-up.",
+        "social_post": "The rise of the Ripped Older Man continues. Nothing humbles you like a guy with a pension outlifting your whole personality.",
+        "hashtags": [
+          "#ROM",
+          "#GymLife",
+          "#StrengthTraining"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "memes": [
       {
